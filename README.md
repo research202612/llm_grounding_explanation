@@ -1,4 +1,4 @@
-# Evidence-Grounded LLM Explanations for Transaction Anomaly Detection
+# When LLM Judges Misinterpret Financial Explanations: Evidence Grounding and Evaluation Bias in Digital Asset Anomaly Detection
 
 Code and full experiment outputs for a pipeline that detects anomalous cryptocurrency transactions (mixing / Tornado Cash) and uses LLMs to explain each prediction **only from the detector's SHAP evidence**. A second set of LLM judges then checks every claim in each explanation against that evidence.
 
