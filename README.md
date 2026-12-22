@@ -144,7 +144,7 @@ python rq5_survey_analysis.py RQ5_survey_results.xlsx
 
 ## Cost
 
-The full run made 82,313 LLM calls and cost **$39.28** in total, excluding connection pings and an abandoned DeepSeek trial (`results/posthoc/api_usage_by_model.csv`).
+The full run made 82,313 LLM calls and cost **$39.28** in total (`results/posthoc/api_usage_by_model.csv`).
 
 ## Citation
 
