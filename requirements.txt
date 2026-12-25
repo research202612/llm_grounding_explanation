@@ -1,0 +1,12 @@
+openai
+lightgbm
+xgboost
+shap
+openpyxl
+scipy
+scikit-learn
+sklearn-compat
+numpy
+pandas
+matplotlib
+sentence-transformers
