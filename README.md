@@ -163,7 +163,7 @@ The full run made 82,313 LLM calls and cost **$39.28** in total (`results/postho
 ```bibtex
 @unpublished{llm_grounding_explanation_2026,
   title  = {When LLM Judges Misinterpret Financial Explanations: Evidence Grounding and Evaluation Bias in Digital Asset Anomaly Detection},
-  author = {AUTHOR NAMES},
+  author = {Na, Gyuyeon and Park, Minjung and Cha, Hyeonjeong and Chai, Sangmi},
   note   = {Manuscript in preparation},
   year   = {2026}
 }
