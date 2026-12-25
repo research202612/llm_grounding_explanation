@@ -42,8 +42,8 @@ Natural-language query ──► Rule Abstraction ──► Detector (LightGBM) 
 │   ├── rule/                 # rule abstraction outputs and accuracy
 │   ├── agreement/            # inter-judge agreement (Cohen's κ, Gwet's AC1)
 │   ├── human_validation/     # completed human annotation sheets + blinding keys
-│   │   ├── stability/        # completed human stability ratings + blinding key
-│   │   └── rq5_survey/       # RQ5 survey: blank form, de-identified answers and results, analysis script
+│   │   ├── Evaluation1.xlsx   # Evaluation 1, all in one file: forms + answers of annotators A, B
+│   │   └── Evaluation2_RQ5.xlsx   # Evaluation 2, all in one file: form + answers of raters R1–R5
 │   ├── posthoc/              # post hoc tables and figures (fig_shap, fig_esr_summary)
 │   ├── summary/              # paper_summary.csv, runtime/cost, system efficiency, stage times
 │   ├── logs/                 # run_config.json, LLM call logs, LLM response caches, judge order
