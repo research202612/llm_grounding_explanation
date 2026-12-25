@@ -49,7 +49,6 @@ Natural-language query ──► Rule Abstraction ──► Detector (LightGBM) 
 │   ├── summary/              # paper_summary.csv, runtime/cost, system efficiency, stage times
 │   ├── logs/                 # run_config.json, LLM call logs, LLM response caches, judge order
 │   └── cache/                # grounding-judge cache for RQ2
-├── requirements.txt
 └── README.md
 ```
 
